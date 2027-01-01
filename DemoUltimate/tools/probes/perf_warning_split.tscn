@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://db1kdps131t8k"]
+
+[ext_resource type="Script" uid="uid://dlnncms1ug06f" path="res://tools/probes/perf_warning_split.gd" id="1"]
+
+[node name="PerfWarningSplit" type="Node"]
+script = ExtResource("1")

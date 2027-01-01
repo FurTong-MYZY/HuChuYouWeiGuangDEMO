@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://cwarn0oom1"]
+
+[ext_resource type="Script" uid="uid://dkhcgiidr5lee" path="res://tools/probes/warning_zoom.gd" id="1"]
+
+[node name="WarningZoom" type="Node"]
+script = ExtResource("1")

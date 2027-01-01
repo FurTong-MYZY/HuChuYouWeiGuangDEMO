@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://c4nftk1b1vt5u"]
+
+[ext_resource type="Script" uid="uid://bccqaeuv4mwsg" path="res://tools/probes/sniper_scene_probe.gd" id="1"]
+
+[node name="SniperSceneProbe" type="Node"]
+script = ExtResource("1")

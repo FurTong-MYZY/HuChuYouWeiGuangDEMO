@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://dyy3e8irvug1i"]
+
+[ext_resource type="Script" uid="uid://247yp6w6igs5" path="res://tools/probes/perf_warning_diag.gd" id="1"]
+
+[node name="PerfWarningDiag" type="Node"]
+script = ExtResource("1")

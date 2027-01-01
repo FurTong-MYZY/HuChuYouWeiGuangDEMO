@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://beg8654lsqv3"]
+
+[ext_resource type="Script" uid="uid://ciu31btdshgeq" path="res://tools/probes/hunter_pack_probe.gd" id="1"]
+
+[node name="HunterPackProbe" type="Node"]
+script = ExtResource("1")

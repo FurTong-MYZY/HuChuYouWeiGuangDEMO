@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://dk5iqlh4fis11"]
+
+[ext_resource type="Script" uid="uid://ct5ifug1s75f3" path="res://tools/probes/mangbiao_art_shot.gd" id="1"]
+
+[node name="MangbiaoArtShot" type="Node"]
+script = ExtResource("1")

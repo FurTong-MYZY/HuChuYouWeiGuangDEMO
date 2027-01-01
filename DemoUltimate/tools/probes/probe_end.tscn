@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://dml7q3nduxiwu"]
+
+[ext_resource type="Script" uid="uid://b08aqwkt71lhg" path="res://tools/probes/probe_end.gd" id="1"]
+
+[node name="ProbeEnd" type="Node"]
+script = ExtResource("1")

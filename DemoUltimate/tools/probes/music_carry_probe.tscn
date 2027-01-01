@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://de4tpfjms32n7"]
+
+[ext_resource type="Script" uid="uid://d18m8u524goh7" path="res://tools/probes/music_carry_probe.gd" id="1"]
+
+[node name="MusicCarryProbe" type="Node2D"]
+script = ExtResource("1")

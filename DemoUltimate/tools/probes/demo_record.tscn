@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://dw3plhg8y7wgc"]
+
+[ext_resource type="Script" uid="uid://dwev7g55c5dh2" path="res://tools/probes/demo_record.gd" id="1"]
+
+[node name="DemoRecord" type="Node"]
+script = ExtResource("1")

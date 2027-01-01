@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://dyyujbs62ve1k"]
+
+[ext_resource type="Script" uid="uid://dfpxj3p5ed8m8" path="res://tools/probes/wave_hit_e2e.gd" id="1"]
+
+[node name="WaveHitE2E" type="Node"]
+script = ExtResource("1")

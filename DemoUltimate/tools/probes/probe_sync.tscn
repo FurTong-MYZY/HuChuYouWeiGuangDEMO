@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://dml7q3nr67twu"]
+
+[ext_resource type="Script" uid="uid://cw3kl2stmtegk" path="res://tools/probes/probe_sync.gd" id="1"]
+
+[node name="ProbeSync" type="Node"]
+script = ExtResource("1")

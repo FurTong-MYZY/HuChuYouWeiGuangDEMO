@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://djcp0rbkvbpuk"]
+
+[ext_resource type="Script" uid="uid://ck6y18xi5rimj" path="res://tools/probes/hunter_shot_probe.gd" id="1"]
+
+[node name="HunterShotProbe" type="Node2D"]
+script = ExtResource("1")

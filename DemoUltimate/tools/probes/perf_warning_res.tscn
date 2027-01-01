@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://lpstlddowsrk"]
+
+[ext_resource type="Script" uid="uid://c4uqme4hub8mk" path="res://tools/probes/perf_warning_res.gd" id="1"]
+
+[node name="PerfWarningRes" type="Node"]
+script = ExtResource("1")

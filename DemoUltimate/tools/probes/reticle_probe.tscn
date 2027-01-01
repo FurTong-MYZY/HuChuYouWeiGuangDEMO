@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://c4j5xqi6sccfc"]
+
+[ext_resource type="Script" uid="uid://c2k4g2lnmgmtv" path="res://tools/probes/reticle_probe.gd" id="1"]
+
+[node name="ReticleProbe" type="Node2D"]
+script = ExtResource("1")

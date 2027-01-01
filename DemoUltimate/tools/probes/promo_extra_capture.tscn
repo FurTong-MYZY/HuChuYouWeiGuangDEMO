@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://cs6vfi5upvuiq"]
+
+[ext_resource type="Script" uid="uid://bteon2v4bxwup" path="res://tools/probes/promo_extra_capture.gd" id="1"]
+
+[node name="PromoExtraCapture" type="Node"]
+script = ExtResource("1")

@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://cmbcityshot01"]
+
+[ext_resource type="Script" uid="uid://c5u7w5tc70aew" path="res://tools/probes/mangbiao_city_shot.gd" id="1"]
+
+[node name="MbCityShot" type="Node"]
+script = ExtResource("1")

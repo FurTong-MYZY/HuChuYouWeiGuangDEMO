@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" uid="uid://c6utt6epuiaiv" path="res://tools/probes/hazard_boot.gd" id="1"]
+
+[node name="HazardBoot" type="Node"]
+script = ExtResource("1")

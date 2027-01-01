@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://dyyte5s62ve1i"]
+
+[ext_resource type="Script" uid="uid://us6ejdlmgluv" path="res://tools/probes/warning_geo_probe.gd" id="1"]
+
+[node name="WarningGeoProbe" type="Node"]
+script = ExtResource("1")

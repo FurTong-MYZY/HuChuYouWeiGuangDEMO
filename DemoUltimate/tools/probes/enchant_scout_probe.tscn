@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://dy6d8d0oupbw5"]
+
+[ext_resource type="Script" uid="uid://ctedknur42n8p" path="res://tools/probes/enchant_scout_probe.gd" id="1"]
+
+[node name="EnchantScoutProbe" type="Node"]
+script = ExtResource("1")

@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bvnnm7sqc4l5u"]
+
+[ext_resource type="Script" uid="uid://h3v1yt2ensak" path="res://tools/probes/warning_view_probe.gd" id="1"]
+
+[node name="WarningViewProbe" type="Node"]
+script = ExtResource("1")
