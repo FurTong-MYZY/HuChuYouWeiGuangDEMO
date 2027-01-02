@@ -11,3 +11,5 @@ BN网盘：https://file.furcupe.dpdns.org/%7Blist%7D?dir=%E7%8B%90%E5%A4%84%E6%9
 获取GDRETools：https://pan.quark.cn/s/0b479efebb12
 
 获取更多：https://transfer-station.furcupe.dpdns.org
+
+> 该仓库已于2027年1月2日正式改名为FoxLumen
